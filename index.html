@@ -308,6 +308,37 @@
     .edu-year { margin-bottom: 0.1rem; }
     .nav-links { display: none; }
   }
+/* Academic profile layout */
+ :root { --bg: #ffffff; --ink: #30383c; --muted: #66747a; --accent: #3d758b; --accent-light: #eef4f6; --rule: #e3e9eb; --serif: Arial, Helvetica, sans-serif; --mono: Arial, Helvetica, sans-serif; }
+ body { font-family: var(--serif); font-size: 16px; line-height: 1.6; }
+ nav .shell { max-width: 980px; }
+ .nav-name, .nav-links a { font-family: var(--serif); letter-spacing: 0; font-weight: 500; }
+ .nav-name { color: var(--ink); }
+ header .shell > div > div { display: flex; flex-direction: column; }
+ header h1 { order: -1; font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: 0; margin: 0 0 0.5rem; }
+ header .eyebrow { font-family: var(--serif); font-size: 0.78rem; text-transform: none; letter-spacing: 0; line-height: 1.4; margin-bottom: 0.35rem; }
+ header .tagline { font-size: 0.82rem; line-height: 1.5; margin: 0.5rem 0 1rem; }
+ header .links-row { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+ header .pill { border: 0; padding: 0; color: var(--accent); font-family: var(--serif); font-size: 0.8rem; letter-spacing: 0; }
+ section { scroll-margin-top: 100px; }
+ section h2 { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--ink); margin-bottom: 1rem; }
+ @media (min-width: 760px) {
+  body { display: grid; grid-template-columns: minmax(24px, 1fr) 200px minmax(0, 700px) minmax(24px, 1fr); column-gap: 40px; align-items: start; }
+  body > nav { grid-column: 1 / -1; grid-row: 1; }
+  body > header { grid-column: 2; grid-row: 2; padding: 3rem 0 0; border: 0; }
+  body > section { grid-column: 3; }
+  body > section#about { grid-row: 2; }
+  body > footer { grid-column: 3; }
+  header .shell, section .shell { max-width: none; padding: 0; }
+  header .shell > div { display: block !important; }
+  header .shell > div > img { width: 100px !important; height: 100px !important; margin-bottom: 1rem; }
+ }
+ @media (max-width: 759px) {
+  .nav-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  nav .shell { flex-wrap: wrap; gap: 0.5rem; }
+  header { padding: 2rem 0; }
+ }
+ 
 </style>
  <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E04W86DXYJ"></script>
@@ -329,8 +360,8 @@
       <li><a href="#about">About</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#publications">Publications</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
+      <li><a href="#cv">CV</a></li>
+     <li><a href="#teaching">Teaching</a></li>
     </ul>
   </div>
 </nav>
@@ -373,8 +404,8 @@
   <div class="shell">
     <h2>About</h2>
     <div class="about-text">
-      <p>I am a Research Fellow at the U.S. Food and Drug Administration’s Center for Devices and Radiological Health. I earned my Ph.D. in Mechanical Engineering from The Pennsylvania State University under the guidance of <a href="https://www.engr.psu.edu/directory/directory-detail-g.aspx?q=CDR10" style="color:var(--accent);text-decoration:none;">Prof. Christopher D. Rahn</a>. My dissertation, <em>"Fault diagnosis, mitigation, and long-term damage evolution in lithium-ion batteries,"</em> was defended in February 2026 and I graduated in August 2026.</p>
-      <p>My research sits at the intersection of control theory and energy systems, with a focus on electrochemical modeling, state estimation, and safety-critical, data-driven control of lithium-ion batteries. I have collaborated with the National Highway Traffic Safety Administration and Idaho National Laboratory.</p>
+      <p>I am a Research Fellow at the FDA’s Center for Devices and Radiological Health. I earned my Ph.D. in Mechanical Engineering at Penn State in 2026 under Prof. Christopher D. Rahn.</p>
+      <p>My research combines control theory and energy systems, focusing on electrochemical modeling, state estimation, and safety-critical, data-driven battery control. I have collaborated with NHTSA and Idaho National Laboratory.</p>
       <p>Previously, I interned at Tesla on the Cell Lifetime Modeling team from August to December 2024.</p>
     </div>
   </div>
@@ -536,119 +567,4 @@
 </section>
 
 <!-- ── EXPERIENCE ── -->
-<section id="experience">
-  <div class="shell">
-    <h2>Experience</h2>
-    <div class="timeline">
-
-     <div class="tl-item">
-        <div class="tl-date">Aug 2026 – Present</div>
-        <div>
-          <div class="tl-title">Research Fellow</div>
-          <div class="tl-org">U.S. Food and Drug Administration</div>
-          <div class="tl-desc">Center for Devices and Radiological Health; Manager:Hamed Ghods.</div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-date">Aug 2024 – Dec 2024</div>
-        <div>
-          <div class="tl-title">Cell Lifetime Modeling Intern</div>
-          <div class="tl-org">Tesla</div>
-          <div class="tl-desc">Battery lifetime modeling; Manager: Rujian Fu.</div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-date">Aug 2022 – Aug 2026</div>
-        <div>
-          <div class="tl-title">Graduate Research Assistant</div>
-          <div class="tl-org">Mechatronics Research Laboratory, Penn State · Adv: Dr. Christopher D. Rahn</div>
-          <div class="tl-desc">Fault diagnostics &amp; mitigation in EV battery packs. NHTSA-funded research (Strategic Partnership Project #19707) subcontracted through Idaho National Laboratory.</div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-date">Oct 2020 – May 2022</div>
-        <div>
-          <div class="tl-title">Graduate Research Assistant</div>
-          <div class="tl-org">Design, Optimization &amp; Control Laboratory, Texas Tech · Adv: Dr. Donald Docimo</div>
-          <div class="tl-desc">Optimization-based reduction and Padé approximants for lithium-ion battery cell models.</div>
-        </div>
-      </div>
-
-      <div class="tl-item">
-        <div class="tl-date">Jun 2019 – Aug 2020</div>
-        <div>
-          <div class="tl-title">Undergraduate Research Assistant</div>
-          <div class="tl-org">Thermal, Fluid &amp; Energy System Laboratory, Seoul National Univ. S&T · Adv: Dr. Changyong Park</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ── EDUCATION ── -->
-<section id="education">
-  <div class="shell">
-    <h2>Education</h2>
-    <ul class="edu-list">
-      <li class="edu-item">
-        <div class="edu-year">2026</div>
-        <div>
-          <div class="edu-deg">Ph.D. Mechanical Engineering</div>
-          <div class="edu-inst">The Pennsylvania State University</div>
-        </div>
-      </li>
-      <li class="edu-item">
-        <div class="edu-year">2022</div>
-        <div>
-          <div class="edu-deg">M.S. Mechanical Engineering</div>
-          <div class="edu-inst">Texas Tech University</div>
-        </div>
-      </li>
-      <li class="edu-item">
-        <div class="edu-year">2020</div>
-        <div>
-          <div class="edu-deg">B.S. Mechanical System Design Engineering</div>
-          <div class="edu-inst">Seoul National University of Science and Technology</div>
-        </div>
-      </li>
-      <li class="edu-item">
-        <div class="edu-year">2016</div>
-        <div>
-          <div class="edu-deg">A.S. Mechatronics</div>
-          <div class="edu-inst">Seoul Jungsu Campus of Korea Polytechnic I</div>
-        </div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ── AWARDS ── -->
-<section id="awards">
-  <div class="shell">
-    <h2>Awards &amp; Service</h2>
-    <ul class="award-list">
-      <li class="award-item">
-        <div class="award-yr">2025</div>
-        <div>College of Engineering Graduate Student Travel Funding, Penn State</div>
-      </li>
-      <li class="award-item">
-        <div class="award-yr">2025</div>
-        <div>Student Grant Award, Modeling, Estimation and Control Conference</div>
-      </li>
-      <li class="award-item">
-        <div class="award-yr">2024</div>
-        <div>ASME Energy Systems Technical Committee Best Paper Award Finalist, ACC</div>
-      </li>
-      <li class="award-item">
-        <div class="award-yr">2026</div>
-        <div>Reviewer — IEEE Transactions on Industrial Electronics; eTransportation; MECC; ACC; IEEE VPPC</div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ── FOOTER 
+<section id="cv"><div class="shell"><h2>CV</h2><div class="about-text"><p><a href="Jihoon_Moon_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></p></div></div></section><section id="teaching"><div class="shell"><h2>Teaching</h2><div class="about-text"><p><strong>Modeling of Dynamic Systems (ME 450)</strong> — Teaching Assistant, The Pennsylvania State University, Spring 2026 and Fall 2022.</p><p><strong>Engineering Design II (ME 4371)</strong> — Teaching Assistant, Texas Tech University, Spring 2022.</p><p><strong>Manufacturing Processes (ME 4376)</strong> — Teaching Assistant, Texas Tech University, Fall 2021.</p></div></div></section><footer>Jihoon Moon</footer></body></html>
